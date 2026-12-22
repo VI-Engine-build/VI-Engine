@@ -1,6 +1,6 @@
 # VI-Engine
 
-![VI-Engine](docs/images/banner.png)
+![VI-Engine](assets/7sjxpyk8sg.jpg)
 
 **The engine that runs Story Mode on your Windows PC.**
 
